@@ -1,0 +1,71 @@
+#launcher{display:none}
+.preflight #launcher{position:fixed;inset:0;display:grid;grid-template-rows:68px 1fr 40px;z-index:10;background:#091921;color:#f3f6f7}
+.preflight>header,.preflight>main,.preflight>footer{visibility:hidden}
+.topbar,.launchFoot,.setupActions{display:flex;align-items:center}
+.topbar,.launchFoot{padding:0 32px;background:#06151d;gap:22px;border-bottom:1px solid var(--border)}
+.topbar img{width:254px}
+.topbar span,.launchFoot{font-size:12px;letter-spacing:1.55px;font-weight:650;color:#a6bbc5}
+.topbar span{border-left:1px solid #365364;padding-left:22px}
+#leave{margin-left:auto;background:transparent;border:0;font-size:18px}
+#leave:hover{color:var(--gold)}
+.launchFoot{justify-content:space-between;border-top:1px solid var(--border);letter-spacing:.65px;font-size:11px}
+.prep{display:grid;grid-template-columns:47% 53%;min-height:0}
+.inspect{background:#10232e;border-right:1px solid var(--border);padding:30px 36px 12px;display:flex;flex-direction:column;min-height:0;overflow:auto}
+.inspect h1{font-size:33px;letter-spacing:-1px;margin:6px 0 17px}
+.checks>div{display:flex;align-items:center;gap:14px;border-top:1px solid #304753;padding:12px 0;min-height:69px}
+.checks b{background:#263e4d;color:#dfeaf1;border-radius:50%;width:29px;height:29px;display:grid;place-items:center;flex:none;font-size:16px}
+#systemRow b,.checks [data-state="ok"] b{background:#163e38;color:var(--green)}
+.checks [data-state="warning"] b{background:#49381d;color:var(--gold)}
+.checks [data-state="bad"] b{background:#512e2b;color:#ff9480}
+.checks strong{font-size:16px}
+.checks small{line-height:1.4;margin-top:3px;color:#bed0d7}
+#setupInfo{border-top:1px solid #304753;padding-top:13px;font-size:14px;line-height:1.44;color:#c0d0d8;overflow-wrap:anywhere;min-height:72px;margin-bottom:8px}
+#setupInfo[data-warn="true"]{color:#ffcf74}
+.setupActions{gap:10px;margin-top:auto}
+.setupActions button{height:47px;font-weight:700}
+#go{flex:1;background:var(--gold);color:#071922;font-size:16px;border:0}
+#go:hover:enabled{background:#ffcf57}
+#launcher button:disabled{opacity:.52;cursor:default}
+.inspect:after{content:'';min-height:25px}
+.playbook{display:grid;grid-template-rows:184px 1fr;min-height:0;background:#0b1b25;overflow:auto}
+.scene{position:relative;overflow:hidden;background:#162730}
+.scene img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.scene span{position:absolute;bottom:10px;left:23px;background:#071922ec;color:#ffcb54;letter-spacing:1.2px;font-size:11px;font-weight:700;padding:5px 8px;transform:skewX(-9deg)}
+.instructions{padding:19px 30px 12px}
+.instructions h2{margin:4px 0 12px;font-size:24px;letter-spacing:-.4px}
+.instructions ol{counter-reset:step;list-style:none;padding:0;margin:0}
+.instructions li{counter-increment:step;position:relative;padding-left:33px;margin-bottom:11px;color:#cbdae2;font-size:14px;line-height:1.42}
+.instructions li:before{content:counter(step);position:absolute;left:0;top:2px;color:#d4e4ed;border:1px solid #415968;border-radius:50%;font-weight:700;width:21px;height:21px;text-align:center;font-size:12px;line-height:20px}
+.instructions strong{color:#fff}
+#launcher kbd{font:600 .94em "Segoe UI";color:#fff;background:#213746;border:1px solid #425864;padding:1px 5px;border-radius:4px;white-space:nowrap}
+.instructions em{color:var(--gold);font-style:normal;font-weight:800}
+.instructions em+em{color:var(--green)}
+.spawn{border-left:3px solid var(--gold);background:#292820;padding:11px 15px;color:#ecdfca;line-height:1.42;font-size:14px}
+.spawn strong:first-child{display:block;color:#ffca52;font-size:15px;margin-bottom:3px}
+
+.quickHelp,.guide .inspect>:not(.quickHelp){display:none}
+.guide .quickHelp{display:block}
+.quickHelp h3{margin:18px 0 5px;color:var(--gold);font-size:16px}
+.quickHelp p{font-size:15px;line-height:1.5}
+#guideBack{width:100%;margin-top:5px;padding:13px;background:var(--gold);color:#071922}
+
+#utilities{margin-left:auto;background:#132834}
+#leave{margin-left:0}
+.guide #utilities,.guide #updateBadge{display:none}
+#launcher #updateBadge{padding:4px 9px;background:transparent;color:#bfd6e1;border:1px solid transparent;font-weight:600;font-size:12px}
+#launcher #updateBadge:hover{color:white;border-color:#587181}
+#launcher #updateBadge.new{color:var(--gold)}
+#toolsBox{background:#10232e;border:1px solid #45606d;color:#eef6fa;border-radius:16px;width:714px;max-width:96vw;padding:23px 27px 15px;box-shadow:0 20px 70px #0008}
+#toolsBox::backdrop{background:#030e16c9}
+.toolHeader,.toolRow{display:flex;align-items:center;gap:12px}
+.toolHeader{justify-content:space-between;margin-bottom:12px}
+.toolHeader h2{margin:4px 0;font-size:25px;letter-spacing:-.7px}
+.toolRow{border-top:1px solid #304753;padding:16px 0}
+.toolRow>div{flex:1}
+.toolRow p{margin:5px 0 0;color:#b8ceda;line-height:1.4;font-size:13px}
+.toolRow button{white-space:nowrap;font-size:13px}
+#result{color:var(--gold);line-height:1.35;font-size:13px;overflow-wrap:anywhere}
+
+.radioTools input{width:160px;accent-color:var(--gold);cursor:pointer}
+.radioTools output{width:49px;color:var(--gold);font-variant-numeric:tabular-nums}
+.radioTools button{min-width:110px}

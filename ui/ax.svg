@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 222" role="img">
+ <title>Citadine à récupérer</title>
+ <defs>
+  <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#ffd06b"/><stop offset=".58" stop-color="#e87e1e"/><stop offset="1" stop-color="#ffd06b"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2=".6"><stop stop-color="#446179"/><stop offset="1" stop-color="#0b1c2a"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#88cdee" opacity=".14"/></pattern>
+  <g id="wheel"><circle r="35" fill="#091722"/><circle r="23" fill="#233849" stroke="#becdd6" stroke-width="4"/><path d="M0-22V22M-21-7L21 7M-13 18L13-18M-13-18L13 18M-21 7L21-7" stroke="#adbfcc" stroke-width="4"/><circle r="7" fill="#13202a" stroke="#e6edef" stroke-width="3"/></g>
+ </defs>
+ <path fill="#142b39" d="M0 0H500V222H0Z"/><path fill="url(#grid)" d="M0 0H500V222H0Z"/>
+ <path d="M22 47V25H44M456 25H478V47M478 175V197H456M22 175V197H44" fill="none" stroke="#6b8d9f" stroke-width="2"/>
+ <ellipse cx="250" cy="188" rx="211" ry="9" fill="#06151d"/>
+ <path d="M72 172L74 134Q75 122 95 120L158 109L218 61Q227 54 246 54H373L392 61L420 110L424 174Z" fill="url(#paint)" stroke="#ffd06b" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M176 111L227 66L282 65V109ZM293 65H377L398 105L293 108Z" fill="url(#glass)" stroke="#142631" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M101 116L409 110M85 150H412" stroke="white" opacity=".38" stroke-width="2"/>
+ <path d="M76 164H414V174H76Z" fill="#091722"/>
+ <path d="M287 109V160H180L175 114" fill="none" stroke="#122238" opacity=".5" stroke-width="2"/>
+ <path d="M277 122h-18" stroke="#142631" stroke-linecap="round" stroke-width="5"/>
+ <path d="M81 130l29-5l-8 12H76Z" fill="#fffadc"/><path d="M414 119h-27l9 12h20Z" fill="#981d25"/>
+ <use href="#wheel" x="134" y="157"/><use href="#wheel" x="360" y="157"/>
+</svg>

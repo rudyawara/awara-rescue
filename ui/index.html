@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; media-src data:; img-src 'self' data:; connect-src 'none'">
+<title>Nürbur Rescue</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="setup.css"></head>
+<body class="preflight">
+<section id="launcher" aria-label="Préparation de la session">
+ <div class="topbar"><img src="logo.svg" alt="Nürbur Rescue"><span>FREE ROAM &nbsp; / &nbsp; EIFEL</span><button id="utilities" disabled>Outils et diagnostic</button><button id="leave" aria-label="Quitter">✕</button></div>
+ <dialog id="toolsBox" aria-labelledby="toolsHeading">
+  <div class="toolHeader"><div><div class="eyebrow">NÜRBUR RESCUE &nbsp; / &nbsp; 1.5.1 HUD</div><h2 id="toolsHeading">Outils et diagnostic</h2></div><button id="closeTools" aria-label="Retour au lanceur">✕</button></div>
+  <div class="toolRow radioTools">
+   <div><strong><label for="radioLevel">Radio du patron</label></strong><p id="radioNotice" aria-live="polite">94 pistes · 8 briefings inclus</p></div>
+   <input type="range" min="5" max="100" step="1" id="radioLevel"><output for="radioLevel" id="radioValue"></output>
+   <button id="listen">Écouter</button>
+  </div>
+  <div class="toolRow"><div><strong>Clavier du plateau</strong><p id="keyHelp"></p></div><button id="bind">Configurer K, U, I</button><button id="restore" hidden>Restaurer le clavier</button></div>
+  <div class="toolRow"><div><strong>Rapport de diagnostic</strong><p>Versions, contrôles et touches en conflit. Aucun nom, chemin personnel ou envoi automatique.</p></div><button id="diagnose">Enregistrer le .txt</button></div>
+  <div class="toolRow"><div><strong id="remoteStatus">Version GitHub</strong><p>Le HUD vérifie la dernière version sur GitHub. Tu choisis quand la télécharger.</p></div><button id="update">Vérifier</button><button id="releases">Ouvrir GitHub ↗</button></div>
+  <div id="result" aria-live="polite"></div>
+ </dialog>
+ <div class="prep">
+  <div class="inspect">
+   <div class="quickHelp">
+    <div class="eyebrow">NÜRBUR RESCUE &nbsp; / &nbsp; AIDE</div>
+    <h1>Guide de conduite</h1>
+    <h3>Chargement automatique</h3>
+    <p>Garde le petit HUD visible et ACE au premier plan. Reste immobile trois secondes en A, puis en B. Si tu bouges, le décompte repart de zéro.</p>
+    <h3>Plateau virtuel</h3>
+    <p>Avec une voiture standard, le HUD simule le chargement. Aucune animation 3D ni touche à configurer. Si tu as déjà un plateau compatible, pars à vide et vérifie tes commandes dans ACE.</p>
+    <h3>Temps et dégâts</h3>
+    <p>Chaque seconde coûte 0,50 € et chaque choc détecté coûte 100 €, plus les réparations. Un voyage rapide en mission peut te mettre hors classement. Le chrono continue pendant la lecture du guide.</p>
+    <button id="guideBack">Retour à la campagne</button>
+   </div>
+   <div class="eyebrow">01 &nbsp; / &nbsp; AVANT DE ROULER</div>
+   <h1>Prépare ton service</h1>
+   <div class="checks">
+    <div id="systemRow"><b>✓</b><div><strong>Windows 64 bits &amp; WebView2</strong><small>Interface chargée</small></div></div>
+    <div id="gameRow"><b>…</b><div><strong>Steam &amp; Assetto Corsa EVO</strong><small>Recherche des bibliothèques Steam…</small></div></div>
+    <div id="truckRow"><b>…</b><div><strong>Plateau virtuel</strong><small>Disponible avec une voiture standard.</small></div></div>
+    <div id="keysRow"><b>…</b><div><strong>Chargement automatique</strong><small>Lecture de la configuration du clavier…</small></div></div>
+   </div>
+   <div id="setupInfo" aria-live="polite">Vérification de Steam et du jeu. Aucun véhicule à installer.</div>
+   <div class="setupActions"><button id="go" disabled>Vérification…</button><button id="again" disabled>Revérifier</button></div>
+  </div>
+  <div class="playbook">
+   <div class="scene"><img src="eifel.jpg" alt="Illustration de dépannage dans l’Eifel"><span>8 APPELS &nbsp; / &nbsp; EIFEL</span></div>
+   <div class="instructions">
+    <div class="eyebrow">02 &nbsp; / &nbsp; DANS LE JEU</div>
+    <h2>Ta première intervention</h2>
+    <ol>
+     <li>Choisis <strong>Free Roam → Eifel → Solo</strong>, puis <strong>ta voiture</strong>. Privilégie le mode fenêtre sans bordure.</li>
+     <li>Dans le petit HUD, clique sur <strong>Prendre l’appel</strong> ou appuie sur <kbd>Ctrl + Alt + Entrée</kbd>. Le chrono démarre au volant.</li>
+     <li>Reste immobile <strong>3 secondes</strong> en <em>A</em> pour charger, puis en <em>B</em> pour livrer. Le HUD simule le transport.</li>
+    </ol>
+    <div class="spawn"><strong>Bloqué au spawn ?</strong>
+    Ton véhicule peut apparaître dans une barrière ou sous la carte. <strong>Avant de prendre l’appel</strong>, ouvre la carte avec <kbd>M</kbd> et fais un voyage rapide vers un autre lieu découvert. Si besoin, essaie un deuxième point.</div>
+   </div>
+  </div>
+ </div>
+ <div class="launchFoot"><span>NÜRBUR RESCUE &nbsp; 1.5.1 HUD</span><button id="updateBadge">Versions GitHub</button><span>En jeu &nbsp; <kbd>Ctrl + Alt + H</kbd> &nbsp; Panneau de campagne</span></div>
+</section>
+<header><div class="brand"><img src="logo.svg" alt="Nürbur Rescue"></div>
+<div class="tools"><button id="guideBtn">Guide</button><button id="service" title="Revenir au petit HUD">Retour au HUD</button><button id="voice">Radio ON</button><button id="exit" title="Quitter le HUD">✕</button></div><div id="phase">EN ATTENTE</div></header>
+<main>
+<aside><div class="eyebrow">CAMPAGNE</div><h2>Secours en Eifel</h2><div id="career"></div><div id="stages"></div><small id="save"></small></aside>
+<section id="left">
+<div class="eyebrow" id="number"></div>
+<h1 id="title"></h1>
+<div id="cargo"><img id="photo" alt="Silhouette du véhicule à récupérer"><span id="model"></span></div>
+<p id="story"></p>
+<div id="list"></div>
+<div id="bill" hidden></div>
+<div class="notice" id="notice"></div>
+<div id="actions"><button id="start">Prendre l’appel</button><button id="resume" hidden>Retour au volant</button><button id="next" hidden>Suite →</button><button id="reset" hidden>Annuler</button></div>
+</section>
+<section id="right">
+<div id="nav"><div><div class="eyebrow" id="leg">MISSION 01</div><strong id="target">Préparation du GPS</strong></div><b id="distance">—</b></div>
+<div id="view"><canvas id="gps"></canvas><img id="panorama" src="eifel.jpg" alt="Dépanneuse dans l’Eifel"><div id="north">↑ N</div><div id="road">Nürburg</div><div id="credit">© OpenStreetMap · ODbL · EifelRP</div></div>
+<section id="strip"><div id="prompt">Rejoins la session dans l’Eifel.</div><div class="line"><div id="progress"></div></div>
+<div id="stats"><b id="clock">00:00</b><span id="impacts">0 choc</span><strong id="net">350 €</strong></div></section>
+<div id="dispatch"><button id="prevCall" title="Appel précédent">‹</button><button id="accept" title="Ctrl + Alt + Entrée">Prendre l’appel</button><button id="nextCall" title="Appel suivant">›</button></div>
+</section>
+</main><footer><span id="signal">En attente</span><span id="key">Contrôle du clavier…</span><span class="hideMini">Ctrl + Alt + H &nbsp; Panneau</span><span class="hideMini">Ctrl + Alt + P &nbsp; Déplacer</span><span id="hot">Ctrl + Alt + H</span></footer>
+<script src="eifel.js"></script><script src="jobs.js"></script><script src="ring.js"></script><script src="bank.js"></script><script src="radio.js"></script><script src="trip.js"></script>
+<script src="setup.js"></script>
+</body></html>

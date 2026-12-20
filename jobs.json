@@ -1,0 +1,210 @@
+[
+  {
+    "title": "Panne de quartier",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Black Falcon",
+      "x": 5193,
+      "z": 4461.5,
+      "r": 35
+    },
+    "end": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "slot": 1,
+    "car": "Citroën AX GTI",
+    "story": "Batterie à plat chez Black Falcon. Le client a gardé les phares allumés pour la photo. Ramène l’AX à deux rues de là.",
+    "radio": "Chez Black Falcon, une Citroën A X, batterie à plat. Il a laissé les phares pour la photo. Trois secondes à l’arrêt et tu la charges.",
+    "fee": 350
+  },
+  {
+    "title": "Le dernier tour",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Ancien paddock",
+      "x": 2908.4,
+      "z": 5925.3,
+      "r": 45
+    },
+    "end": {
+      "name": "BMW M Test Centre",
+      "x": 2933.3,
+      "z": 5511.3,
+      "r": 38
+    },
+    "slot": 2,
+    "car": "Porsche 911 GT3 RS",
+    "story": "Le pilote a senti une vibration dans le paddock. Le mécano a retrouvé la cause. Il manque trois écrous.",
+    "radio": "Au vieux paddock, une Porsche neuf cent onze gé té trois erre esse. Il manque trois écrous. Tu me la ramènes avec ceux qui restent.",
+    "fee": 470
+  },
+  {
+    "title": "Kart en famille",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Ring Kartbahn",
+      "x": 2679.0,
+      "z": 6183.5,
+      "r": 62
+    },
+    "end": {
+      "name": "Ancien paddock",
+      "x": 2908.4,
+      "z": 5925.3,
+      "r": 45
+    },
+    "slot": 3,
+    "car": "Audi RS 6 Avant",
+    "story": "Le break familial fuit devant le karting. Il y a quatre casques dans le coffre et plus une goutte de liquide de refroidissement.",
+    "radio": "File au karting. L’Audi erre esse six du papa a surchauffé. C’est le gamin qui va devoir le ramener.",
+    "fee": 620
+  },
+  {
+    "title": "La frite de trop",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Devil’s Diner",
+      "x": 3996.7,
+      "z": 4838.9,
+      "r": 43
+    },
+    "end": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "slot": 1,
+    "car": "Citroën AX GTI",
+    "story": "Embrayage hors service au Devil’s Diner. Le client jure que la fumée venait de la cuisine.",
+    "radio": "Une A X au parking du Daïneur. Embrayage grillé. Apparemment, ça couvre même l’odeur des frites.",
+    "fee": 780
+  },
+  {
+    "title": "La note du resto",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Pistenklause",
+      "x": 3054.1,
+      "z": 5348.8,
+      "r": 35
+    },
+    "end": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "slot": 2,
+    "car": "Porsche 911 Carrera",
+    "story": "La Carrera a perdu son liquide de refroidissement devant la Pistenklause. La flaque est plus grande que la place de parking.",
+    "radio": "Une Porsche neuf cent onze devant le resto, radiateur percé. Récupère-la avant qu’on lui facture la terrasse.",
+    "fee": 1050
+  },
+  {
+    "title": "Une jante en moins",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Hoffmann · Breidscheid",
+      "x": 3211.1,
+      "z": 2091.9,
+      "r": 46
+    },
+    "end": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "slot": 3,
+    "car": "BMW M3 Touring",
+    "story": "Jante fendue à Breidscheid. Le propriétaire du break préfère rentrer en taxi. Ramène sa BMW à Meuspath.",
+    "radio": "À Breïdchaïd, une béhème M trois Touring, jante fendue. Le client dit que le trottoir a surgi de nulle part.",
+    "fee": 1470
+  },
+  {
+    "title": "Dernier contrôle",
+    "start": {
+      "name": "Meuspath · Manthey",
+      "x": 5100.7,
+      "z": 4379.2,
+      "r": 55
+    },
+    "pickup": {
+      "name": "Aral · Adenau",
+      "x": 2791.9,
+      "z": 1324.5,
+      "r": 43
+    },
+    "end": {
+      "name": "Garage Touristenfahrten",
+      "x": 3962.6,
+      "z": 4844.5,
+      "r": 46
+    },
+    "slot": 1,
+    "car": "Citroën AX GTI",
+    "story": "L’AX de démonstration a perdu sa courroie à Adenau. Rapporte-la au garage des Touristenfahrten. La direction de piste t’y attend.",
+    "radio": "Station d’Adenaou. Encore une Citroën A X. Courroie cassée. Tu me la déposes à l’entrée du circuit.",
+    "fee": 1830
+  },
+  {
+    "title": "Sauvetage sur le Ring",
+    "start": {
+      "name": "Garage Touristenfahrten",
+      "x": 3962.6,
+      "z": 4844.5,
+      "r": 46
+    },
+    "pickup": {
+      "name": "Brünnchen",
+      "x": 6789.1,
+      "z": 2253.8,
+      "r": 75
+    },
+    "end": {
+      "name": "Garage Touristenfahrten",
+      "x": 3962.6,
+      "z": 4844.5,
+      "r": 46
+    },
+    "slot": 2,
+    "car": "Porsche 911 GT3 RS",
+    "story": "Départ Touristenfahrten. Entre sur la Nordschleife et suis le sens du tour. À Brünnchen, gare-toi à l’écart de la trajectoire puis ressors par Döttinger Höhe.",
+    "radio": "Entre sur la Nordchlaïfe. Une gé té trois erre esse en panne à Brünnchen. Ramène la Porsche par la fin du tour. Et oublie ton chrono.",
+    "fee": 4200
+  }
+]
